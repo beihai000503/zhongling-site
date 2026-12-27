@@ -1,2 +1,4 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
+
+Sitemap: https://beihai000503.github.io/zhongling-site/sitemap.xml

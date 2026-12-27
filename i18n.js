@@ -9,8 +9,8 @@
 
   var DICT = {
     'zh-CN': {
-      'meta.title': '钟灵Concorde · 个人主页',
-      'meta.description': '钟灵Concorde的个人主页：在南京读技校、学计算机的高二学生，喜欢航空、航天、铁路和安卓刷机，记录兴趣方向、在编项目、学习进度与联系方式。',
+      'meta.title': '钟灵软件设计局 · 钟灵航空｜钟灵 Concorde 个人主页',
+      'meta.description': '钟灵软件设计局（钟灵航空工业与软件集团，简称钟软）与钟灵 Concorde 的个人主页：在南京读技校、学计算机的学生，喜欢航空、航天、铁路与安卓刷机；也把腾讯 Marvis 接进 DeepSeek Harness 的安卓插件（dsh-go-marvis）放在这里。',
 
       'app.title': '钟灵Concorde · 个人主页',
       'app.status': '在线',
@@ -137,7 +137,7 @@
     },
 
     'zh-TW': {
-      'meta.title': '钟灵Concorde · 個人首頁',
+      'meta.title': '鐘靈軟體設計局 · 鐘靈航空｜鐘靈 Concorde 個人首頁',
       'meta.description': '钟灵Concorde的個人首頁：在南京讀高職、學資訊的二年級學生，喜歡航空、太空、鐵路和安卓刷機，記錄興趣方向、製作中專案、學習進度與聯絡方式。',
 
       'app.title': '钟灵Concorde · 個人首頁',
@@ -265,7 +265,7 @@
     },
 
     en: {
-      'meta.title': '钟灵Concorde · Personal Site',
+      'meta.title': 'Zhongling Software Design Bureau · Zhongling Aviation | 钟灵Concorde',
       'meta.description': 'Personal site of 钟灵Concorde — a computer science student in Nanjing into aviation, spaceflight, railways and Android modding.',
 
       'app.title': '钟灵Concorde · Personal Site',
@@ -393,7 +393,7 @@
     },
 
     ja: {
-      'meta.title': '钟灵Concorde · 個人サイト',
+      'meta.title': '鐘靈軟體設計局 · 鐘靈航空｜鐘靈 Concorde 個人サイト',
       'meta.description': '钟灵Concordeの個人サイト。南京の工業高校で情報を学ぶ2年生。航空・宇宙・鉄道・Android が好きで、興味分野や制作中のプロジェクト、学習状況、連絡先をまとめています。',
 
       'app.title': '钟灵Concorde · 個人サイト',
